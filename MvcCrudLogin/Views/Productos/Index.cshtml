@@ -1,0 +1,31 @@
+﻿@model IEnumerable<MvcCrudLogin.Models.Producto>
+@{
+    ViewData["Title"] = "Productos";
+}
+<h2>Productos</h2>
+<p><a class="btn btn-success" href="/Productos/Create">Crear</a></p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Nombre</td>
+                <td>@p.Precio</td>
+                <td>@p.Stock</td>
+                <td>
+                    <a class="btn btn-sm btn-primary" href="/Productos/Details/@p.Id">Ver</a>
+                    <a class="btn btn-sm btn-warning" href="/Productos/Edit/@p.Id">Editar</a>
+                    <a class="btn btn-sm btn-danger" href="/Productos/Delete/@p.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

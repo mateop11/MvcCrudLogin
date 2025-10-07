@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+<div class="text-center">
+    <h1 class="display-4">Bienvenido</h1>
+    <p class="lead">Accede con tu cuenta y usa el CRUD de productos.</p>
+    <div class="mt-4">
+        <a class="btn btn-primary me-2" asp-area="Identity" asp-page="/Account/Login">Login</a>
+        <a class="btn btn-outline-primary me-2" asp-area="Identity" asp-page="/Account/Register">Registrarse</a>
+        <a class="btn btn-success" asp-controller="Productos" asp-action="Index">Ir al CRUD</a>
+    </div>
+</div>

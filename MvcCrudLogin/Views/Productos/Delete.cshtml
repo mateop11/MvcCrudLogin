@@ -1,0 +1,11 @@
+﻿@model MvcCrudLogin.Models.Producto
+@{
+    ViewData["Title"] = "Eliminar";
+}
+<h2>Eliminar</h2>
+<p>¿Seguro que deseas eliminar <strong>@Model.Nombre</strong>?</p>
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button class="btn btn-danger" type="submit">Eliminar</button>
+    <a class="btn btn-secondary" href="/Productos">Cancelar</a>
+</form>
